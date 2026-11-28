@@ -1,0 +1,75 @@
+#SKILLS {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 60px 20px;
+}
+#SKILLS h1 {
+  font-size: 55px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 100px;
+  transform: translateY(-50px);
+}
+#SKILLS h1::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 12px auto 0;
+  background-color: white;
+}
+#SkillsList {
+  display: flex;
+  gap: 30px;
+}
+.Skill {
+  flex: 1;
+  text-align: center;
+  transform: translateY(-15px);
+}
+.Skill i {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.Skill h3 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.Skill p {
+  font-size: 18px;
+  margin: 0;
+}
+#PROJECTS {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 60px 20px;
+}
+#PROJECTS h1 {
+  font-size: 55px;
+  font-weight: bold;
+  margin-bottom: 50px;
+  transform: translateY(-40px);
+}
+#PROJECTS h1::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin-top: 12px;
+  background-color: rgb(67, 99, 126);
+}
+#ProjectList {
+  display: flex;
+  gap: 30px;
+}
+.Project h3 {
+  font-size: 25px;
+}
+.Project p {
+  color: #666;
+}

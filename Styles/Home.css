@@ -1,0 +1,70 @@
+
+#Intro {
+  height: 600px;
+}
+#Intro .row {
+  height: 100%;
+  color:  rgb(43, 53, 70);
+}
+#Intro .h1a {
+  font-size: 90px;
+  font-weight: bolder;
+}
+#HOME{
+  height: calc(950px - 100px);
+  display: flex;
+  align-items: center;
+}
+#IntroText p {
+  font-size: 30px;
+  font-weight: bold;
+}
+#IntroText {
+  padding-bottom: 10px;
+}
+#HOME a {
+  color:  rgb(43, 53, 70);
+  font-size: 40px;
+  margin-right: 6px;
+}
+
+#Intro {
+  height: 600px;
+}
+#Intro .row {
+  height: 100%;
+  color:  rgb(43, 53, 70);
+}
+#AboutBtn {
+  display: inline-block;
+  padding: 12px 28px;
+  margin-top: 12px;
+  margin-bottom: 17px;
+  background-color:  rgb(43, 53, 70);
+  color: rgb(255, 255, 255) !important;
+  font-size: 18px !important;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+#AboutBtn:hover {
+  background-color:  rgba(43, 53, 70, 0.719);
+  transform: translateY(-2px);
+}
+
+#IntroIMG {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#IntroIMG img {
+  width: 450px;
+  height: 450;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.col-lg-4 {
+  text-align: center;
+}

@@ -1,0 +1,208 @@
+.navbar {
+  height: 100px;
+  background-color: rgb(43, 53, 70);
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  position: sticky;
+}
+
+.navbar .container-fluid {
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.navbar-brand {
+  font-size: 35px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-link {
+  color: white;
+  margin-right: 10px;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.navbar-nav {
+  margin-right: 0;
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+  color: rgba(255, 255, 255, 0.527) !important;
+}
+body {
+  background-color:  rgb(255, 255, 255);
+}
+
+
+@media (max-width: 1000px) {
+  #CONTACT {
+    padding: 60px 20px;
+  }
+
+  #ContactContainer {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  #ContactInfo,
+  #ContactForm {
+    width: 100%;
+  }
+
+  #ContactInfo {
+    text-align: center;
+  }
+
+  #ContactInfo h1 {
+    font-size: 40px;
+  }
+
+  #ContactInfo h1::after {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #FLname {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  #FLname > div {
+    width: 100%;
+  }
+
+  #ContactInfo > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #Email {
+    justify-content: center;
+  }
+
+  .navbar {
+    height: auto;
+  }
+
+  .navbar .container-fluid {
+    padding: 15px 20px;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  .navbar-brand {
+    margin: 0;
+    margin-bottom: 10px;
+
+    font-size: 28px;
+  }
+
+  .navbar-nav {
+    margin: 0;
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .nav-link {
+    margin: 0;
+    font-size: 16px;
+  }
+
+  #Intro {
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  #IntroText {
+    text-align: center;
+    padding-bottom: 40px;
+  }
+
+  #IntroText h1 {
+    font-size: 40px;
+  }
+
+  #IntroText p {
+    font-size: 18px;
+  }
+
+  #IntroIMG img {
+    width: 250px;
+    height: 250px;
+  }
+
+  #ABOUTME {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  #PersonalIMG img {
+    width: 230px;
+    height: 350px;
+  }
+
+  #AboutText {
+    width: 100%;
+    padding: 30px 10px 0;
+    text-align: center;
+  }
+
+  #AboutText h1 {
+    font-size: 40px;
+  }
+
+  #AboutText {
+    text-align: center;
+  }
+
+  #AboutText h1::after {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  #SkillsList {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .Skill {
+    width: 100%;
+  }
+
+  #SKILLS {
+    padding: 50px 30px;
+  }
+
+  #SKILLS h1 {
+    font-size: 45px;
+    margin-bottom: 40px;
+  }
+
+  #SKILLS .Skill h3 {
+    font-size: 25px;
+  }
+
+  #SKILLS .Skill p {
+    font-size: 17px;
+  }
+  #ProjectList {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .Project {
+    width: 100%;
+  }
+
+  #PROJECTS h1 {
+    font-size: 45px;
+  }
+}
