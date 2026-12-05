@@ -4,7 +4,11 @@
   font-family: sans-serif;
   display: flex;
   align-items: center;
-  position: sticky;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  margin-top: 0;
 }
 
 .navbar .container-fluid {
@@ -36,7 +40,9 @@
 body {
   background-color:  rgb(255, 255, 255);
 }
-
+main{
+  margin-top: 100px;
+}
 
 @media (max-width: 1000px) {
   #CONTACT {

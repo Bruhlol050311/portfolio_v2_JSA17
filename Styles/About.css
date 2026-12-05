@@ -1,5 +1,5 @@
 #ABOUTME {
-  height: calc(100vh - 90px); /* Calculates */
+  min-height: calc(100vh - 90px); /*Calculates*/
   display: flex;
   justify-content: center;
   align-items: center;
@@ -53,12 +53,15 @@
   font-weight: bold;
 }
 #HOBBIES {
-  min-height: 600px;
+  height: 600px;
   display: flex;
   align-items: center;
 }
 #HOBBIES .container {
   width: 100%;
+}
+#HobbyHeader{
+  margin-bottom: 80px ;
 }
 #HOBBIES .row {
   width: 100%;

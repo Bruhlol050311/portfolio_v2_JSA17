@@ -1,10 +1,4 @@
-#SKILLS {
-  min-height: 600px;
-  display: flex;
-  align-items: center;
-  color: white;
-  padding: 60px 20px;
-}
+/*
 #SKILLS h1 {
   font-size: 55px;
   font-weight: bold;
@@ -41,21 +35,24 @@
 .Skill p {
   font-size: 18px;
   margin: 0;
-}
-#PROJECTS {
-  min-height: 600px;
+} */
+
+
+
+.SkillSecs {
   display: flex;
   align-items: center;
   background-color: white;
   padding: 60px 20px;
+  min-height: 400px;
 }
-#PROJECTS h1 {
-  font-size: 55px;
+.SkillHeaders{
+  font-size: 60px;
   font-weight: bold;
   margin-bottom: 50px;
   transform: translateY(-40px);
 }
-#PROJECTS h1::after {
+.SkillHeaders::after {
   content: "";
   display: block;
   width: 70px;
